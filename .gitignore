@@ -1,0 +1,30 @@
+# Output directories
+Session_*/
+*.etl
+*.pcapng
+*.evtx
+
+# Temporary files
+*.tmp
+*.log
+
+# Export files (may contain sensitive data)
+*.zip
+Certificates.csv
+Certificates.json
+NetworkInfo.json
+MAC_Addresses.txt
+Events_*.csv
+DiagnosticResults.json
+
+# Certificate files
+*.cer
+*.pfx
+*.p12
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
